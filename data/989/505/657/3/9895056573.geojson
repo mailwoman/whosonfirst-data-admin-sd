@@ -9,6 +9,18 @@
     "geom:bbox":"32.5708,15.5662,32.5708,15.5662",
     "geom:latitude":15.5662,
     "geom:longitude":32.5708,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Al Taif",
+    "gn:country_code":"SD",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12324109,
+    "gn:latitude":15.5662,
+    "gn:longitude":32.5708,
+    "gn:modification_date":"2021-09-12",
+    "gn:name":"\u0650Al Taif",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707383 (Khartoum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324109"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056573,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"\u0650Al Taif",
     "wof:parent_id":1091707383,
     "wof:placetype":"locality",

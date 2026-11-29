@@ -9,6 +9,18 @@
     "geom:bbox":"28.74102,9.81704,28.74102,9.81704",
     "geom:latitude":9.81704,
     "geom:longitude":28.74102,
+    "gn:admin1_code":"50",
+    "gn:asciiname":"Alsunut",
+    "gn:country_code":"SD",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492710,
+    "gn:latitude":9.81704,
+    "gn:longitude":28.74102,
+    "gn:modification_date":"2022-07-13",
+    "gn:name":"Alsunut",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091711067 (Abyei PCA Area), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492710: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492710"
         }
     ],
     "mz:is_current":1,
@@ -72,7 +89,7 @@
         }
     ],
     "wof:id":9895056596,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Alsunut",
     "wof:parent_id":1091711067,
     "wof:placetype":"locality",

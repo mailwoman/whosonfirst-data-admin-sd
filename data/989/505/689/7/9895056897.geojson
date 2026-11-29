@@ -9,6 +9,18 @@
     "geom:bbox":"22.49276,13.49943,22.49276,13.49943",
     "geom:latitude":13.49943,
     "geom:longitude":22.49276,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Arbokonei",
+    "gn:country_code":"SD",
+    "gn:dem":784,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13050637,
+    "gn:latitude":13.49943,
+    "gn:longitude":22.49276,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Arbokonei",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705485 (El Geneina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13050637: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13050637"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056897,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Arbokonei",
     "wof:parent_id":1091705485,
     "wof:placetype":"locality",

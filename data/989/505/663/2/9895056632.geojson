@@ -9,6 +9,18 @@
     "geom:bbox":"23.25856,15.07548,23.25856,15.07548",
     "geom:latitude":15.07548,
     "geom:longitude":23.25856,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Karnoi",
+    "gn:country_code":"SD",
+    "gn:dem":825,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12749942,
+    "gn:latitude":15.07548,
+    "gn:longitude":23.25856,
+    "gn:modification_date":"2024-03-20",
+    "gn:name":"Karnoi",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705507 (Kornoi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12749942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12749942"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056632,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Karnoi",
     "wof:parent_id":1091705507,
     "wof:placetype":"locality",

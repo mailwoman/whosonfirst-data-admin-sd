@@ -9,7 +9,19 @@
     "geom:bbox":"32.26928,14.72775,32.26928,14.72775",
     "geom:latitude":14.72775,
     "geom:longitude":32.26928,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Al-Qutaynah",
+    "gn:country_code":"SD",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132451,
+    "gn:latitude":14.72775,
+    "gn:longitude":32.26928,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Al-Qu\u1e6daynah",
     "gn:population":26893,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706319 (El Gutaina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132451"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056958,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Al-Qu\u1e6daynah",
     "wof:parent_id":1091706319,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.61914,13.54937,22.61914,13.54937",
     "geom:latitude":13.54937,
     "geom:longitude":22.61914,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Goz Jamad",
+    "gn:country_code":"SD",
+    "gn:dem":797,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060339,
+    "gn:latitude":13.54937,
+    "gn:longitude":22.61914,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Goz Jamad",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707477 (Kreinik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060339"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056954,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Goz Jamad",
     "wof:parent_id":1091707477,
     "wof:placetype":"locality",

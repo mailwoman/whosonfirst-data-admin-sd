@@ -9,6 +9,18 @@
     "geom:bbox":"34.12,10,34.12,10",
     "geom:latitude":10.0,
     "geom:longitude":34.12,
+    "gn:admin1_code":"42",
+    "gn:asciiname":"Yabus",
+    "gn:country_code":"SD",
+    "gn:dem":508,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12491999,
+    "gn:latitude":10,
+    "gn:longitude":34.12,
+    "gn:modification_date":"2022-06-28",
+    "gn:name":"Yabus",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705503 (El Kurmuk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12491999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12491999"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056575,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Yabus",
     "wof:parent_id":1091705503,
     "wof:placetype":"locality",

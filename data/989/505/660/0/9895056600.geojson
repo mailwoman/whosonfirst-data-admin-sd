@@ -9,6 +9,18 @@
     "geom:bbox":"32.14417,13.20444,32.14417,13.20444",
     "geom:latitude":13.20444,
     "geom:longitude":32.14417,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Abu Ariash",
+    "gn:country_code":"SD",
+    "gn:dem":396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493827,
+    "gn:latitude":13.20444,
+    "gn:longitude":32.14417,
+    "gn:modification_date":"2022-09-08",
+    "gn:name":"Abu Ariash",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091708727 (Tendalti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493827: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493827"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056600,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Abu Ariash",
     "wof:parent_id":1091708727,
     "wof:placetype":"locality",

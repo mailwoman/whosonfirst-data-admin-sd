@@ -9,6 +9,18 @@
     "geom:bbox":"32.63488,13.40664,32.63488,13.40664",
     "geom:latitude":13.40664,
     "geom:longitude":32.63488,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Marabei Wad Elibaih",
+    "gn:country_code":"SD",
+    "gn:dem":381,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493850,
+    "gn:latitude":13.40664,
+    "gn:longitude":32.63488,
+    "gn:modification_date":"2024-07-14",
+    "gn:name":"Marabei Wad Elibaih",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707753 (Rabak), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493850: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493850"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056614,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Marabei Wad Elibaih",
     "wof:parent_id":1091707753,
     "wof:placetype":"locality",

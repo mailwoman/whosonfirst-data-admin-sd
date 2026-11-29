@@ -9,6 +9,18 @@
     "geom:bbox":"22.94453,13.03906,22.94453,13.03906",
     "geom:latitude":13.03906,
     "geom:longitude":22.94453,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Hashaba",
+    "gn:country_code":"SD",
+    "gn:dem":716,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954318,
+    "gn:latitude":13.03906,
+    "gn:longitude":22.94453,
+    "gn:modification_date":"2024-08-05",
+    "gn:name":"Hashaba",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707477 (Kreinik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954318: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954318"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056889,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Hashaba",
     "wof:parent_id":1091707477,
     "wof:placetype":"locality",

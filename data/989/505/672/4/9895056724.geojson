@@ -9,6 +9,18 @@
     "geom:bbox":"22.54071,12.72718,22.54071,12.72718",
     "geom:latitude":12.72718,
     "geom:longitude":22.54071,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Dulmanga",
+    "gn:country_code":"SD",
+    "gn:dem":722,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902975,
+    "gn:latitude":12.72718,
+    "gn:longitude":22.54071,
+    "gn:modification_date":"2024-06-10",
+    "gn:name":"Dulmanga",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706945 (Habila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902975: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902975"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056724,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Dulmanga",
     "wof:parent_id":1091706945,
     "wof:placetype":"locality",

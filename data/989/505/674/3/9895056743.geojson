@@ -9,6 +9,18 @@
     "geom:bbox":"22.1035,12.95262,22.1035,12.95262",
     "geom:latitude":12.95262,
     "geom:longitude":22.1035,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Kukayei",
+    "gn:country_code":"SD",
+    "gn:dem":833,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903014,
+    "gn:latitude":12.95262,
+    "gn:longitude":22.1035,
+    "gn:modification_date":"2024-06-10",
+    "gn:name":"Kukayei",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903014: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903014"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056743,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Kukayei",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

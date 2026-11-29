@@ -9,6 +9,18 @@
     "geom:bbox":"22.03151,12.65709,22.03151,12.65709",
     "geom:latitude":12.65709,
     "geom:longitude":22.03151,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Hile Hajta",
+    "gn:country_code":"SD",
+    "gn:dem":643,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12903067,
+    "gn:latitude":12.65709,
+    "gn:longitude":22.03151,
+    "gn:modification_date":"2024-06-10",
+    "gn:name":"Hile Hajta",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903067: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903067"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056766,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Hile Hajta",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

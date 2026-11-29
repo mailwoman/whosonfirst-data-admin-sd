@@ -9,6 +9,17 @@
     "geom:bbox":"22.51477,12.05383,22.51477,12.05383",
     "geom:latitude":12.05383,
     "geom:longitude":22.51477,
+    "gn:asciiname":"Jimeza Babiker",
+    "gn:country_code":"SD",
+    "gn:dem":573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060261,
+    "gn:latitude":12.05383,
+    "gn:longitude":22.51477,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Jimeza Babiker",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF county 1091710149 (Foro Baranga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060261"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +71,7 @@
         }
     ],
     "wof:id":9895056931,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Jimeza Babiker",
     "wof:parent_id":1091710149,
     "wof:placetype":"locality",

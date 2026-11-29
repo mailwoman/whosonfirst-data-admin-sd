@@ -9,6 +9,18 @@
     "geom:bbox":"22.92893,12.97511,22.92893,12.97511",
     "geom:latitude":12.97511,
     "geom:longitude":22.92893,
+    "gn:admin1_code":"61",
+    "gn:asciiname":"Rungatas",
+    "gn:country_code":"SD",
+    "gn:dem":727,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954322,
+    "gn:latitude":12.97511,
+    "gn:longitude":22.92893,
+    "gn:modification_date":"2024-08-05",
+    "gn:name":"Rungatas",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091710189 (Azum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954322: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954322"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056893,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Rungatas",
     "wof:parent_id":1091710189,
     "wof:placetype":"locality",

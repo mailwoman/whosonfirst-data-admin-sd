@@ -9,6 +9,18 @@
     "geom:bbox":"34.00054,9.96014,34.00054,9.96014",
     "geom:latitude":9.96014,
     "geom:longitude":34.00054,
+    "gn:admin1_code":"42",
+    "gn:asciiname":"Belatuma",
+    "gn:country_code":"SD",
+    "gn:dem":496,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492056,
+    "gn:latitude":9.96014,
+    "gn:longitude":34.00054,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Belatuma",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705503 (El Kurmuk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492056"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056576,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Belatuma",
     "wof:parent_id":1091705503,
     "wof:placetype":"locality",

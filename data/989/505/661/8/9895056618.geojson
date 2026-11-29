@@ -9,6 +9,18 @@
     "geom:bbox":"32.29853,12.22701,32.29853,12.22701",
     "geom:latitude":12.22701,
     "geom:longitude":32.29853,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Alakaf",
+    "gn:country_code":"SD",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493855,
+    "gn:latitude":12.22701,
+    "gn:longitude":32.29853,
+    "gn:modification_date":"2022-09-08",
+    "gn:name":"Alakaf",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091708931 (El Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493855"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056618,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Alakaf",
     "wof:parent_id":1091708931,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"32.61316,13.31926,32.61316,13.31926",
     "geom:latitude":13.31926,
     "geom:longitude":32.61316,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Al Jazeera Aba",
+    "gn:country_code":"SD",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493849,
+    "gn:latitude":13.31926,
+    "gn:longitude":32.61316,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Al Jazeera Aba",
     "gn:population":21683,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707753 (Rabak), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493849"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056613,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Al Jazeera Aba",
     "wof:parent_id":1091707753,
     "wof:placetype":"locality",

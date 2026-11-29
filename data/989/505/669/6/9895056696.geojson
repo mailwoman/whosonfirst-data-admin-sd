@@ -9,6 +9,18 @@
     "geom:bbox":"22.18518,12.73625,22.18518,12.73625",
     "geom:latitude":12.73625,
     "geom:longitude":22.18518,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Abaye",
+    "gn:country_code":"SD",
+    "gn:dem":679,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902935,
+    "gn:latitude":12.73625,
+    "gn:longitude":22.18518,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Abaye",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902935: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902935"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056696,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Abaye",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

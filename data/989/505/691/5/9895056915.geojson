@@ -9,6 +9,18 @@
     "geom:bbox":"23.01824,13.42994,23.01824,13.42994",
     "geom:latitude":13.42994,
     "geom:longitude":23.01824,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Sessebang",
+    "gn:country_code":"SD",
+    "gn:dem":816,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060223,
+    "gn:latitude":13.42994,
+    "gn:longitude":23.01824,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Sessebang",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707477 (Kreinik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060223: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060223"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056915,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Sessebang",
     "wof:parent_id":1091707477,
     "wof:placetype":"locality",

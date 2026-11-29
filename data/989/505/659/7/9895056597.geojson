@@ -9,6 +9,18 @@
     "geom:bbox":"24.74033,11.91306,24.74033,11.91306",
     "geom:latitude":11.91306,
     "geom:longitude":24.74033,
+    "gn:admin1_code":"49",
+    "gn:asciiname":"Dagarais",
+    "gn:country_code":"SD",
+    "gn:dem":645,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492964,
+    "gn:latitude":11.91306,
+    "gn:longitude":24.74033,
+    "gn:modification_date":"2022-07-27",
+    "gn:name":"Dagarais",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707279 (El Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492964: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492964"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056597,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Dagarais",
     "wof:parent_id":1091707279,
     "wof:placetype":"locality",

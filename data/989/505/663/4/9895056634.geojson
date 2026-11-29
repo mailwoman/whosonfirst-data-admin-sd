@@ -9,6 +9,17 @@
     "geom:bbox":"22.16753,12.69197,22.16753,12.69197",
     "geom:latitude":12.69197,
     "geom:longitude":22.16753,
+    "gn:asciiname":"Ndurita",
+    "gn:country_code":"SD",
+    "gn:dem":662,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902858,
+    "gn:latitude":12.69197,
+    "gn:longitude":22.16753,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Ndurita",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +71,7 @@
         }
     ],
     "wof:id":9895056634,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Ndurita",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

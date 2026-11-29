@@ -9,6 +9,18 @@
     "geom:bbox":"32.5653,15.6108,32.5653,15.6108",
     "geom:latitude":15.6108,
     "geom:longitude":32.5653,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Garden City",
+    "gn:country_code":"SD",
+    "gn:dem":386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12324110,
+    "gn:latitude":15.6108,
+    "gn:longitude":32.5653,
+    "gn:modification_date":"2021-09-12",
+    "gn:name":"Garden City",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707383 (Khartoum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324110"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056574,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Garden City",
     "wof:parent_id":1091707383,
     "wof:placetype":"locality",

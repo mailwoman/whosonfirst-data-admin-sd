@@ -9,6 +9,18 @@
     "geom:bbox":"22.68701,12.74464,22.68701,12.74464",
     "geom:latitude":12.74464,
     "geom:longitude":22.68701,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Dar Awin",
+    "gn:country_code":"SD",
+    "gn:dem":675,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954287,
+    "gn:latitude":12.74464,
+    "gn:longitude":22.68701,
+    "gn:modification_date":"2024-08-05",
+    "gn:name":"Dar Awin",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091710189 (Azum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954287: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954287"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056881,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Dar Awin",
     "wof:parent_id":1091710189,
     "wof:placetype":"locality",

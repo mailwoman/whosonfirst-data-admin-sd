@@ -9,6 +9,18 @@
     "geom:bbox":"22.352,13.85066,22.352,13.85066",
     "geom:latitude":13.85066,
     "geom:longitude":22.352,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Sebet Ardu",
+    "gn:country_code":"SD",
+    "gn:dem":981,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060206,
+    "gn:latitude":13.85066,
+    "gn:longitude":22.352,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Sebet Ardu",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091709547 (Sirba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060206: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060206"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056912,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Sebet Ardu",
     "wof:parent_id":1091709547,
     "wof:placetype":"locality",

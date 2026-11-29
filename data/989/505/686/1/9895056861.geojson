@@ -9,6 +9,18 @@
     "geom:bbox":"22.5551,12.93571,22.5551,12.93571",
     "geom:latitude":12.93571,
     "geom:longitude":22.5551,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Abun Elilie",
+    "gn:country_code":"SD",
+    "gn:dem":810,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12954179,
+    "gn:latitude":12.93571,
+    "gn:longitude":22.5551,
+    "gn:modification_date":"2024-08-03",
+    "gn:name":"Abun Elilie",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707477 (Kreinik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12954179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12954179"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056861,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Abun Elilie",
     "wof:parent_id":1091707477,
     "wof:placetype":"locality",

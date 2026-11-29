@@ -9,7 +9,20 @@
     "geom:bbox":"28.43493,9.59525,28.43493,9.59525",
     "geom:latitude":9.59525,
     "geom:longitude":28.43493,
+    "gn:admin1_code":"62",
+    "gn:asciiname":"Abyei",
+    "gn:country_code":"SD",
+    "gn:dem":403,
+    "gn:elevation":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":380308,
+    "gn:latitude":9.59525,
+    "gn:longitude":28.43493,
+    "gn:modification_date":"2025-11-15",
+    "gn:name":"Abyei",
     "gn:population":20000,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091711067 (Abyei PCA Area), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 380308: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/380308"
         }
     ],
     "mz:is_current":1,
@@ -73,7 +91,7 @@
         }
     ],
     "wof:id":9895056561,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Abyei",
     "wof:parent_id":1091711067,
     "wof:placetype":"locality",
