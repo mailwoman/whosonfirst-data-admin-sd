@@ -9,6 +9,18 @@
     "geom:bbox":"32.5668,15.6037,32.5668,15.6037",
     "geom:latitude":15.6037,
     "geom:longitude":32.5668,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Burri Al Drayssah",
+    "gn:country_code":"SD",
+    "gn:dem":378,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":377045,
+    "gn:latitude":15.6037,
+    "gn:longitude":32.5668,
+    "gn:modification_date":"2021-09-12",
+    "gn:name":"Burri Al Drayssah",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707383 (Khartoum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 377045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/377045"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056558,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Burri Al Drayssah",
     "wof:parent_id":1091707383,
     "wof:placetype":"locality",

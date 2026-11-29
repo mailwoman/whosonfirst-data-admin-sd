@@ -9,6 +9,18 @@
     "geom:bbox":"22.00818,13.04819,22.00818,13.04819",
     "geom:latitude":13.04819,
     "geom:longitude":22.00818,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Dabala",
+    "gn:country_code":"SD",
+    "gn:dem":703,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903002,
+    "gn:latitude":13.04819,
+    "gn:longitude":22.00818,
+    "gn:modification_date":"2024-06-10",
+    "gn:name":"Dabala",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903002: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903002"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056735,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Dabala",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

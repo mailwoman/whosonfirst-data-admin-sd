@@ -9,6 +9,18 @@
     "geom:bbox":"32.10469,11.94713,32.10469,11.94713",
     "geom:latitude":11.94713,
     "geom:longitude":32.10469,
+    "gn:admin1_code":"50",
+    "gn:asciiname":"Almegainis",
+    "gn:country_code":"SD",
+    "gn:dem":438,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493854,
+    "gn:latitude":11.94713,
+    "gn:longitude":32.10469,
+    "gn:modification_date":"2022-09-08",
+    "gn:name":"Almegainis",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676923 (South Kordufan), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493854"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092535,
-    "wof:lastmodified":1795746227,
+    "wof:lastmodified":1795933112,
     "wof:name":"Almegainis",
     "wof:parent_id":85676923,
     "wof:placetype":"locality",

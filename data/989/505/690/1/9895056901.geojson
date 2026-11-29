@@ -9,6 +9,18 @@
     "geom:bbox":"22.37596,13.49336,22.37596,13.49336",
     "geom:latitude":13.49336,
     "geom:longitude":22.37596,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Korti",
+    "gn:country_code":"SD",
+    "gn:dem":803,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060180,
+    "gn:latitude":13.49336,
+    "gn:longitude":22.37596,
+    "gn:modification_date":"2024-08-14",
+    "gn:name":"Korti",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705485 (El Geneina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056901,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Korti",
     "wof:parent_id":1091705485,
     "wof:placetype":"locality",

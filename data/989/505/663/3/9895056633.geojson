@@ -9,7 +9,21 @@
     "geom:bbox":"32.37714,13.88232,32.37714,13.88232",
     "geom:latitude":13.88232,
     "geom:longitude":32.37714,
+    "gn:admin1_code":"41",
+    "gn:admin2_code":"8051148",
+    "gn:asciiname":"ALdinigila wad dhahi",
+    "gn:country_code":"SD",
+    "gn:dem":383,
+    "gn:elevation":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12809070,
+    "gn:latitude":13.88232,
+    "gn:longitude":32.37714,
+    "gn:modification_date":"2024-05-16",
+    "gn:name":"ALdinigila wad dhahi",
     "gn:population":15000,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706319 (El Gutaina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12809070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12809070"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895056633,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"ALdinigila wad dhahi",
     "wof:parent_id":1091706319,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.0022,12.88514,22.0022,12.88514",
     "geom:latitude":12.88514,
     "geom:longitude":22.0022,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Ngawre",
+    "gn:country_code":"SD",
+    "gn:dem":696,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902923,
+    "gn:latitude":12.88514,
+    "gn:longitude":22.0022,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Ngawre",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902923"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056685,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Ngawre",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

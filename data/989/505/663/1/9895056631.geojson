@@ -9,6 +9,18 @@
     "geom:bbox":"24.83147,15.09037,24.83147,15.09037",
     "geom:latitude":15.09037,
     "geom:longitude":24.83147,
+    "gn:admin1_code":"55",
+    "gn:asciiname":"az-Zurq",
+    "gn:country_code":"SD",
+    "gn:dem":880,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12747096,
+    "gn:latitude":15.09037,
+    "gn:longitude":24.83147,
+    "gn:modification_date":"2024-07-14",
+    "gn:name":"az-Zurq",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707521 (Kutum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12747096: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12747096"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056631,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"az-Zurq",
     "wof:parent_id":1091707521,
     "wof:placetype":"locality",

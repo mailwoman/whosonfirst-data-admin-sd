@@ -9,6 +9,18 @@
     "geom:bbox":"22.14513,12.79491,22.14513,12.79491",
     "geom:latitude":12.79491,
     "geom:longitude":22.14513,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Ustane Koma Gognei",
+    "gn:country_code":"SD",
+    "gn:dem":759,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902873,
+    "gn:latitude":12.79491,
+    "gn:longitude":22.14513,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Ustane Koma Gognei",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705349 (Beida), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902873"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056647,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Ustane Koma Gognei",
     "wof:parent_id":1091705349,
     "wof:placetype":"locality",

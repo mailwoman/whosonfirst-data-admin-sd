@@ -9,6 +9,18 @@
     "geom:bbox":"32.53338,12.89616,32.53338,12.89616",
     "geom:latitude":12.89616,
     "geom:longitude":32.53338,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"El Salam-Alsabaa",
+    "gn:country_code":"SD",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493852,
+    "gn:latitude":12.89616,
+    "gn:longitude":32.53338,
+    "gn:modification_date":"2022-09-08",
+    "gn:name":"El Salam-Alsabaa",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091708931 (El Salam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493852"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056616,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"El Salam-Alsabaa",
     "wof:parent_id":1091708931,
     "wof:placetype":"locality",

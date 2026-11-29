@@ -9,6 +9,18 @@
     "geom:bbox":"22.41653,12.46981,22.41653,12.46981",
     "geom:latitude":12.46981,
     "geom:longitude":22.41653,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Jorlasei",
+    "gn:country_code":"SD",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903087,
+    "gn:latitude":12.46981,
+    "gn:longitude":22.41653,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Jorlasei",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706945 (Habila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903087"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056771,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Jorlasei",
     "wof:parent_id":1091706945,
     "wof:placetype":"locality",

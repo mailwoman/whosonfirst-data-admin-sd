@@ -9,6 +9,18 @@
     "geom:bbox":"31.6864,14.25902,31.6864,14.25902",
     "geom:latitude":14.25902,
     "geom:longitude":31.6864,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"El Halba",
+    "gn:country_code":"SD",
+    "gn:dem":398,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493864,
+    "gn:latitude":14.25902,
+    "gn:longitude":31.6864,
+    "gn:modification_date":"2022-09-08",
+    "gn:name":"El Halba",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091707399 (El Douiem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493864"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056626,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"El Halba",
     "wof:parent_id":1091707399,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"22.52254,13.374,22.52254,13.374",
     "geom:latitude":13.374,
     "geom:longitude":22.52254,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Kajaa",
+    "gn:country_code":"SD",
+    "gn:dem":834,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909029,
+    "gn:latitude":13.374,
+    "gn:longitude":22.52254,
+    "gn:modification_date":"2024-06-24",
+    "gn:name":"Kajaa",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705485 (El Geneina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056826,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Kajaa",
     "wof:parent_id":1091705485,
     "wof:placetype":"locality",

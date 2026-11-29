@@ -9,6 +9,18 @@
     "geom:bbox":"22.46281,13.41593,22.46281,13.41593",
     "geom:latitude":13.41593,
     "geom:longitude":22.46281,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Hile Zalan",
+    "gn:country_code":"SD",
+    "gn:dem":759,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060317,
+    "gn:latitude":13.41593,
+    "gn:longitude":22.46281,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Hile Zalan",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705485 (El Geneina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060317"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056948,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Hile Zalan",
     "wof:parent_id":1091705485,
     "wof:placetype":"locality",

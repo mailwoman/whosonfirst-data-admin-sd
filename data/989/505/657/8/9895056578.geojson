@@ -9,6 +9,18 @@
     "geom:bbox":"34.84896,10.95114,34.84896,10.95114",
     "geom:latitude":10.95114,
     "geom:longitude":34.84896,
+    "gn:admin1_code":"42",
+    "gn:asciiname":"Gasis",
+    "gn:country_code":"SD",
+    "gn:dem":723,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492058,
+    "gn:latitude":10.95114,
+    "gn:longitude":34.84896,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Gasis",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091709399 (Geissan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056578,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Gasis",
     "wof:parent_id":1091709399,
     "wof:placetype":"locality",

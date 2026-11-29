@@ -9,7 +9,20 @@
     "geom:bbox":"33.24919,14.4741,33.24919,14.4741",
     "geom:latitude":14.4741,
     "geom:longitude":33.24919,
+    "gn:admin1_code":"38",
+    "gn:asciiname":"Nagaro",
+    "gn:country_code":"SD",
+    "gn:dem":407,
+    "gn:elevation":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12104575,
+    "gn:latitude":14.4741,
+    "gn:longitude":33.24919,
+    "gn:modification_date":"2019-11-22",
+    "gn:name":"Nagaro",
     "gn:population":1109,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706349 (El Hasaheesa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12104575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12104575"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895056570,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Nagaro",
     "wof:parent_id":1091706349,
     "wof:placetype":"locality",

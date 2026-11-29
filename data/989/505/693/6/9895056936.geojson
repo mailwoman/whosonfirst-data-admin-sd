@@ -9,6 +9,18 @@
     "geom:bbox":"22.54775,12.10804,22.54775,12.10804",
     "geom:latitude":12.10804,
     "geom:longitude":22.54775,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Buro",
+    "gn:country_code":"SD",
+    "gn:dem":591,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060267,
+    "gn:latitude":12.10804,
+    "gn:longitude":22.54775,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Buro",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091710149 (Foro Baranga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060267: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060267"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056936,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Buro",
     "wof:parent_id":1091710149,
     "wof:placetype":"locality",

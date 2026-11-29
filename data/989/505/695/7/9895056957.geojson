@@ -9,7 +9,19 @@
     "geom:bbox":"34.09197,14.10776,34.09197,14.10776",
     "geom:latitude":14.10776,
     "geom:longitude":34.09197,
+    "gn:admin1_code":"39",
+    "gn:asciiname":"Al-Faw",
+    "gn:country_code":"SD",
+    "gn:dem":442,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132450,
+    "gn:latitude":14.10776,
+    "gn:longitude":34.09197,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Al-F\u0101w",
     "gn:population":30629,
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091706297 (El Faw), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132450"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895056957,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Al-F\u0101w",
     "wof:parent_id":1091706297,
     "wof:placetype":"locality",

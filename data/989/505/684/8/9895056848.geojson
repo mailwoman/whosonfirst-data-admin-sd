@@ -9,6 +9,18 @@
     "geom:bbox":"22.40122,13.40898,22.40122,13.40898",
     "geom:latitude":13.40898,
     "geom:longitude":22.40122,
+    "gn:admin1_code":"47",
+    "gn:asciiname":"Abu Mahanei",
+    "gn:country_code":"SD",
+    "gn:dem":778,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909054,
+    "gn:latitude":13.40898,
+    "gn:longitude":22.40122,
+    "gn:modification_date":"2024-06-24",
+    "gn:name":"Abu Mahanei",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"SD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091705485 (El Geneina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895056848,
-    "wof:lastmodified":1795735041,
+    "wof:lastmodified":1795933112,
     "wof:name":"Abu Mahanei",
     "wof:parent_id":1091705485,
     "wof:placetype":"locality",
