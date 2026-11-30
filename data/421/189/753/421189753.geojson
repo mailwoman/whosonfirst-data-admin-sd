@@ -13,6 +13,13 @@
     "lbl:bbox":"30.452126,19.150302,30.492126,19.190302",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 363417: \"Dongola\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/363417"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":5.0,
@@ -307,6 +314,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":363417,
         "gp:id":1431895,
         "qs_pg:id":1116709,
         "wd:id":"Q821321"
@@ -327,7 +335,7 @@
         }
     ],
     "wof:id":421189753,
-    "wof:lastmodified":1690862913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dongola",
     "wof:parent_id":1091705759,
     "wof:placetype":"locality",
